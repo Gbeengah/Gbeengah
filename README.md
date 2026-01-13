@@ -12,6 +12,7 @@
 ### Cloud
 ![AWS](https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-111?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-111?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 ### DevOps / IaC / Containers
 ![Docker](https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker&logoColor=white)
