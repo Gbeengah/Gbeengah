@@ -33,6 +33,9 @@
 ## 🧾 Certifications
 - AWS Certified DevOps Engineer – Professional
 - AWS Certified Solutions Architect – Associate
+- Microsoft Certified Azure Administrator - Associate
+- Certified Kubernetes Expert
+- Cisco Certified Networking Professional Enterprise - CCNP 
 
 ---
 
